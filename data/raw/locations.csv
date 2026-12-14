@@ -1,0 +1,16 @@
+Location_ID,Sensor_ID,Street_Name,District,Latitude,Longitude,Road_Type,Speed_Limit_KMH
+L001,S001,Anna Salai,District 1,13.0569,80.2425,Highway,60
+L002,S002,Mount Road,District 1,13.06,80.25,Main Road,50
+L003,S003,Guindy Junction,District 2,13.0067,80.2206,Highway,60
+L004,S004,T Nagar Junction,District 2,13.0418,80.2341,Main Road,50
+L005,S005,Adyar Bridge,District 3,13.0068,80.257,Bridge,40
+L006,S006,Velachery Main Road,District 3,12.9815,80.218,Main Road,50
+L007,S007,OMR Junction,District 4,12.9352,80.23,Highway,60
+L008,S008,Sholinganallur,District 4,12.901,80.2279,Highway,60
+L009,S009,Porur Junction,District 5,13.038,80.1565,Main Road,50
+L010,S010,Tambaram Junction,District 5,12.9249,80.1,Highway,60
+L011,S011,Marina Junction,District 1,13.05,80.2824,Main Road,40
+L012,S012,Egmore Junction,District 1,13.0732,80.2609,Main Road,50
+L013,S013,Pallavaram Junction,District 5,12.9675,80.1491,Main Road,50
+L014,S014,Chrompet Junction,District 5,12.9516,80.1462,Main Road,50
+L015,S015,Madhya Kailash,District 3,13.0108,80.2528,Main Road,50

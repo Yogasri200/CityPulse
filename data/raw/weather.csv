@@ -1,0 +1,6 @@
+Weather_ID,Temperature_C,Precipitation_Intensity,Precipitation_MM,Visibility_KM,Road_Surface
+W001,29.5,None,0.0,10.0,Dry
+W002,28.2,Light,2.5,8.0,Wet
+W003,26.7,Moderate,8.0,5.0,Wet
+W004,25.1,Heavy,18.0,2.0,Very Wet
+W005,30.1,None,0.0,10.0,Dry

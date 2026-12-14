@@ -1,0 +1,97 @@
+Time_ID,Time,Hour,Minute,Operational_Period
+1,00:00,0,0,Night
+2,00:15,0,15,Night
+3,00:30,0,30,Night
+4,00:45,0,45,Night
+5,01:00,1,0,Night
+6,01:15,1,15,Night
+7,01:30,1,30,Night
+8,01:45,1,45,Night
+9,02:00,2,0,Night
+10,02:15,2,15,Night
+11,02:30,2,30,Night
+12,02:45,2,45,Night
+13,03:00,3,0,Night
+14,03:15,3,15,Night
+15,03:30,3,30,Night
+16,03:45,3,45,Night
+17,04:00,4,0,Night
+18,04:15,4,15,Night
+19,04:30,4,30,Night
+20,04:45,4,45,Night
+21,05:00,5,0,Night
+22,05:15,5,15,Night
+23,05:30,5,30,Night
+24,05:45,5,45,Night
+25,06:00,6,0,Night
+26,06:15,6,15,Night
+27,06:30,6,30,Night
+28,06:45,6,45,Night
+29,07:00,7,0,Morning Peak
+30,07:15,7,15,Morning Peak
+31,07:30,7,30,Morning Peak
+32,07:45,7,45,Morning Peak
+33,08:00,8,0,Morning Peak
+34,08:15,8,15,Morning Peak
+35,08:30,8,30,Morning Peak
+36,08:45,8,45,Morning Peak
+37,09:00,9,0,Morning Peak
+38,09:15,9,15,Morning Peak
+39,09:30,9,30,Morning Peak
+40,09:45,9,45,Morning Peak
+41,10:00,10,0,Off-Peak
+42,10:15,10,15,Off-Peak
+43,10:30,10,30,Off-Peak
+44,10:45,10,45,Off-Peak
+45,11:00,11,0,Off-Peak
+46,11:15,11,15,Off-Peak
+47,11:30,11,30,Off-Peak
+48,11:45,11,45,Off-Peak
+49,12:00,12,0,Off-Peak
+50,12:15,12,15,Off-Peak
+51,12:30,12,30,Off-Peak
+52,12:45,12,45,Off-Peak
+53,13:00,13,0,Off-Peak
+54,13:15,13,15,Off-Peak
+55,13:30,13,30,Off-Peak
+56,13:45,13,45,Off-Peak
+57,14:00,14,0,Off-Peak
+58,14:15,14,15,Off-Peak
+59,14:30,14,30,Off-Peak
+60,14:45,14,45,Off-Peak
+61,15:00,15,0,Off-Peak
+62,15:15,15,15,Off-Peak
+63,15:30,15,30,Off-Peak
+64,15:45,15,45,Off-Peak
+65,16:00,16,0,Off-Peak
+66,16:15,16,15,Off-Peak
+67,16:30,16,30,Off-Peak
+68,16:45,16,45,Off-Peak
+69,17:00,17,0,Evening Peak
+70,17:15,17,15,Evening Peak
+71,17:30,17,30,Evening Peak
+72,17:45,17,45,Evening Peak
+73,18:00,18,0,Evening Peak
+74,18:15,18,15,Evening Peak
+75,18:30,18,30,Evening Peak
+76,18:45,18,45,Evening Peak
+77,19:00,19,0,Evening Peak
+78,19:15,19,15,Evening Peak
+79,19:30,19,30,Evening Peak
+80,19:45,19,45,Evening Peak
+81,20:00,20,0,Evening Peak
+82,20:15,20,15,Evening Peak
+83,20:30,20,30,Evening Peak
+84,20:45,20,45,Evening Peak
+85,21:00,21,0,Night
+86,21:15,21,15,Night
+87,21:30,21,30,Night
+88,21:45,21,45,Night
+89,22:00,22,0,Night
+90,22:15,22,15,Night
+91,22:30,22,30,Night
+92,22:45,22,45,Night
+93,23:00,23,0,Night
+94,23:15,23,15,Night
+95,23:30,23,30,Night
+96,23:45,23,45,Night
