@@ -193,16 +193,16 @@ Trips are spread evenly across the three emergency types (158 / 166 / 176).
 
 **Dashboard – KPIs and congestion by location**
 
-![Dashboard KPIs](docs/dashboard_kpis.png)
+![Dashboard KPIs](docs/Screenshot_2026-12-14_21_42_42.png)
 
 **Congestion analysis and highest-congestion locations**
 
-![Congestion analysis](docs/congestion_analysis.png)
+![Congestion analysis](docs/Screenshot_2026-12-14_21_42_57.png)
 
 **Emergency route optimizer (L001 → L015)**
 
-![Route](docs/route.png)
+![Route](docs/Screenshot_2026-12-14_21_43_32.png)
 
 **Traffic hotspot map**
 
-![Hotspot map](docs/hotspot_map.png)
+![Hotspot map](docs/Screenshot_2026-12-14_21_43_41.png)
