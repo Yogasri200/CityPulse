@@ -115,3 +115,94 @@ streamlit run dashboard/app.py      # 7. launch dashboard
 ## Author
 
 Built as a Data Warehousing & Data Mining project.
+
+## Project Output
+
+> These results were reproduced with the project's own logic on the included `data/raw` CSVs (seed 42). Your PostgreSQL run should match.
+
+### Data volume
+
+| File | Rows |
+|---|---|
+| locations.csv | 15 |
+| time.csv | 96 |
+| dates.csv | 90 |
+| weather.csv | 5 |
+| traffic_flow.csv | 129,600 |
+| emergency_trips.csv | 500 |
+
+### Dashboard KPIs
+
+| 📍 Locations | 🚦 Traffic Records | 📊 Avg Congestion | 🚑 Emergency Trips |
+|---|---|---|---|
+| 15 | 129,600 | 28.65 | 500 |
+
+### Congestion by location (top 5)
+
+| Location | Street | District | Avg Congestion | Avg Speed (km/h) |
+|---|---|---|---|---|
+| L008 | Sholinganallur | District 4 | 45.33 | 40.07 |
+| L003 | Guindy Junction | District 2 | 45.29 | 40.10 |
+| L007 | OMR Junction | District 4 | 45.19 | 40.19 |
+| L004 | T Nagar Junction | District 2 | 37.91 | 40.07 |
+| L001 | Anna Salai | District 1 | 30.96 | 47.61 |
+
+The lowest are Adyar Bridge (16.36) and Marina Junction (16.35). The four deliberately congested generator locations (L003, L004, L007, L008) are the four worst.
+
+### Congestion by operational period
+
+| Period | Avg Congestion |
+|---|---|
+| Evening Peak | 64.93 |
+| Morning Peak | 58.06 |
+| Off-Peak | 30.93 |
+| Night | 3.71 |
+
+### DBSCAN clusters (`eps=0.7`, `min_samples=2`)
+
+| Cluster | Locations | Avg Congestion |
+|---|---|---|
+| 0 | 2 (L007, L008 – OMR corridor) | 45.26 |
+| 1 | 9 | 26.58 |
+| 2 | 2 (L013, L014 – Pallavaram/Chrompet) | 23.09 |
+| −1 (noise) | 2 (L009 Porur, L010 Tambaram) | – |
+
+Hotspots with congestion ≥ 50: **0** (the highest is 45.33), so `data/processed/dbscan_hotspots.csv` contains only its header row.
+
+### Emergency route (L001 → L015)
+
+```
+L001 → L002 → L003 → L004 → L005 → L006 → L007 → L008 → L009 → L010 → L011 → L012 → L013 → L014 → L015
+```
+
+15 stops. The busiest segment is L007 → L008 (45.26% congestion). The cost shown is about 1.84 in the script's relative units (see Known Limitations).
+
+### Emergency trip statistics
+
+| Metric | Mean |
+|---|---|
+| Expected duration | 14.61 min |
+| Actual duration | 21.79 min |
+| Delay | 7.18 min |
+
+Trips are spread evenly across the three emergency types (158 / 166 / 176).
+
+### Screens
+
+> Captured from the running Streamlit app (`http://localhost:8501`).
+
+**Dashboard – KPIs and congestion by location**
+
+![Dashboard KPIs](docs/dashboard_kpis.png)
+
+**Congestion analysis and highest-congestion locations**
+
+![Congestion analysis](docs/congestion_analysis.png)
+
+**Emergency route optimizer (L001 → L015)**
+
+![Route](docs/route.png)
+
+**Traffic hotspot map**
+
+![Hotspot map](docs/hotspot_map.png)
